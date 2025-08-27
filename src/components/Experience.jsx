@@ -17,7 +17,7 @@ const ExperiencePage = () => {
     {
       title: "WEB development intern",
       company: "Glucian Technology Pvt. Ltd.",
-      period: "August 2025",
+      period: "June -July 2025",
       description:
         "Built full-stack web applications using MongoDB, Express.js, React.js, and Node.js. Integrated APIs, database operations, and dynamic UI components for real-world projects. Enhanced problem-solving skills through debugging, performance optimization, and teamwork.",
       logo: Glucian,
