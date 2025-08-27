@@ -81,7 +81,7 @@ const Navbar = () => {
           transition={{ duration: 0.6 }}
           className="text-2xl font-bold text-green-400 tracking-wide cursor-pointer"
         >
-          Shobhit - (Mern Stack Developer)
+          Shobhit - (Mern Stack)
         </motion.div>
 
         {/* Desktop & Tablet Menu */}
